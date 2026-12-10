@@ -22,3 +22,6 @@ O usuário deve inserir:
 - A sua idade 
 - selecionar entre: 1. excelente, 2. bom e 3. ruim.
 Esse processo se repete 50 vezes. Ao final, o programa exibe a quantidade total de avaliações **Excelentes** e **Ruins** para o usuário.
+
+## 🎓 Contexto acadêmico
+Projeto acadêmico desenvolvido como parte de atividades de formação em Desenvolvimento de Sistemas, com o objetivo de aplicar conhecimentos de programação, estruturas condicionais e processamento de dados.
